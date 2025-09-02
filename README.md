@@ -1,1 +1,1 @@
-# TinyShell---Linux-Like-Shell-in-C-
+# TinyShell Linux Like Shell in C++
